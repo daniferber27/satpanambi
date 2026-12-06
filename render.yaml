@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: sat-inundaciones-panambi-g11
+    runtime: python
+    plan: free
+    branch: main
+    autoDeployTrigger: commit
+    buildCommand: python -m compileall backend
+    startCommand: python backend/server_testing_final.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: SAT_BIND_HOST
+        value: 0.0.0.0
+      - key: SAT_ADMIN_PASSWORD
+        sync: false
+      - key: SAT_OPERATOR_PASSWORD
+        sync: false
+      - key: TURNSTILE_SITE_KEY
+        sync: false
+      - key: TURNSTILE_SECRET_KEY
+        sync: false
