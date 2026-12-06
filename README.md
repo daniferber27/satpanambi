@@ -159,3 +159,6 @@ Esto permite apuntar a un almacenamiento persistente sin cambiar el código. Par
 ├── package.json
 └── DEPLOY_RENDER.md
 ```
+#Para bot de telegram
+9132796171:AAH1unhDPKXIS_QpRYaFgvwG3EGuCXQPnvg
+-5531760204
